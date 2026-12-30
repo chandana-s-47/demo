@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 thsi is QA file
+=======
+thsi is QA file
+checking stash cmd
+>>>>>>> 479e15b (updating from dev)
